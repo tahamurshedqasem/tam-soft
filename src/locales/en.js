@@ -1,0 +1,292 @@
+// locales/en.js
+export default {
+  nav: {
+    home: "Home",
+    services: "Services",
+    portfolio: "Portfolio",
+    pricing: "Pricing",
+    about: "About",
+    contact: "Contact",
+    getStarted: "Get Started",
+    login: "Login",
+    register: "Register",
+  },
+  hero: {
+    badge: "Digital Marketing Agency of the Year 2024",
+    title1: "Transform Your",
+    title2: "Digital Presence",
+    description:
+      "We help brands grow through strategic social media management and digital marketing that delivers real results",
+    cta1: "Get Started",
+    cta2: "View Portfolio",
+  },
+  services: {
+    title: "Our Services",
+    subtitle:
+      "Comprehensive digital marketing solutions tailored to your needs",
+    learnMore: "Learn More",
+    socialMedia: {
+      title: "Social Media Management",
+      description:
+        "Strategic management of your social media platforms to engage your audience and build community.",
+      stats: "Engagement Rate",
+      features: [
+        "Content Calendar",
+        "Community Management",
+        "Analytics",
+        "Strategy",
+      ],
+    },
+    content: {
+      title: "Content Creation",
+      description:
+        "Engaging, high-quality content that tells your brand story and connects with your audience.",
+      stats: "Videos Created",
+      features: ["Photography", "Videography", "Copywriting", "Graphics"],
+    },
+    design: {
+      title: "Social Media Design",
+      description:
+        "Eye-catching visuals that stop the scroll and make your brand unforgettable.",
+      stats: "Designs Made",
+      features: [
+        "Brand Identity",
+        "Motion Graphics",
+        "Infographics",
+        "Templates",
+      ],
+    },
+    video: {
+      title: "Video Reels Creation",
+      description:
+        "Short-form video content that drives engagement and tells your story in seconds.",
+      stats: "Views",
+      features: ["Concept Development", "Filming", "Editing", "Animation"],
+    },
+    consulting: {
+      title: "Digital Marketing Consulting",
+      description:
+        "Expert advice to optimize your marketing strategy and maximize ROI.",
+      stats: "Happy Clients",
+      features: ["Strategy", "Analytics", "Optimization", "Reporting"],
+    },
+    brand: {
+      title: "Brand Strategy",
+      description:
+        "Comprehensive brand development and positioning for market leadership.",
+      stats: "Success Rate",
+      features: [
+        "Brand Voice",
+        "Positioning",
+        "Market Research",
+        "Competitor Analysis",
+      ],
+    },
+  },
+  stats: {
+    projects: "Projects",
+    satisfaction: "Satisfaction",
+    awards: "Awards",
+    happyClients: "Happy Clients",
+    awardsWon: "Awards Won",
+    yearsExperience: "Years Experience",
+    projectsDone: "Projects Done",
+  },
+  process: {
+    title: "Our Process",
+    subtitle: "How we bring your vision to life",
+    discovery: "Discovery",
+    discoveryDesc:
+      "We dive deep into your brand, goals, and audience to create a tailored strategy.",
+    strategy: "Strategy",
+    strategyDesc:
+      "Our experts craft a comprehensive plan with clear objectives and timelines.",
+    execution: "Execution",
+    executionDesc:
+      "We bring the strategy to life with creative content and campaigns.",
+    analysis: "Analysis",
+    analysisDesc:
+      "Continuous monitoring and optimization to ensure the best results.",
+  },
+  projects: {
+    title: "Our Recent Work",
+    subtitle: "Explore our latest projects and success stories",
+    viewProject: "View Project",
+    viewAll: "View All Projects",
+    socialCampaign: "Social Media Campaign",
+    brandIdentity: "Brand Identity Design",
+    socialPosts: "Social Media Posts",
+    marketingCampaign: "Marketing Campaign",
+    logoDesign: "Logo Design",
+    instagramStories: "Instagram Stories",
+    campaigns: "Campaigns",
+    branding: "Branding",
+    social: "Social Media",
+  },
+  testimonials: {
+    title: "Client Testimonials",
+    subtitle: "What our clients say about us",
+    at: "at",
+    ceo: "CEO",
+    marketingDirector: "Marketing Director",
+    founder: "Founder",
+    brandManager: "Brand Manager",
+    testimonial1:
+      "Tam Soft transformed our social media presence completely. Their strategic approach and creative content increased our engagement by 300% within just 3 months.",
+    testimonial2:
+      "The team at Tam Soft is exceptional. They understand our brand perfectly and deliver work that exceeds expectations every single time.",
+    testimonial3:
+      "Working with Tam Soft has been a game-changer for our startup. Their content strategy increased our engagement by 200% and helped us reach new audiences.",
+    testimonial4:
+      "The best decision we made was partnering with Tam Soft. They've helped us build a strong brand presence online and achieve our marketing goals.",
+  },
+  contact: {
+    title: "Get In Touch",
+    subtitle: "Let's discuss how we can help your business grow",
+    name: "Name",
+    namePlaceholder: "Enter your name",
+    email: "Email",
+    emailPlaceholder: "Enter your email",
+    message: "Message",
+    messagePlaceholder: "Tell us about your project",
+    send: "Send Message",
+    info: "Contact Information",
+    phone: "Phone",
+    address: "Address",
+    follow: "Follow Us",
+    success: "Message sent successfully!",
+    error: "Error sending message. Please try again.",
+  },
+  cta: {
+    title: "Ready to Grow Your Business?",
+    description:
+      "Let's create something amazing together. Join over 500+ happy clients who have transformed their digital presence with us.",
+    button: "Start Your Journey",
+    trust1: "100% Satisfaction",
+    trust2: "Award Winning",
+    trust3: "24/7 Support",
+  },
+  pricing: {
+    title: "Pricing Plans",
+    subtitle: "Choose the perfect plan for your business",
+    starter: {
+      name: "Starter",
+      price: "$499",
+      description: "Perfect for small businesses",
+      features: [
+        "Social Media Management (2 platforms)",
+        "4 Posts per week",
+        "Basic Analytics",
+        "Email Support",
+      ],
+    },
+    professional: {
+      name: "Professional",
+      price: "$999",
+      description: "For growing businesses",
+      features: [
+        "Social Media Management (4 platforms)",
+        "Daily Posts",
+        "Advanced Analytics",
+        "Priority Support",
+        "Content Strategy",
+      ],
+    },
+    business: {
+      name: "Business",
+      price: "$1,999",
+      description: "For established brands",
+      features: [
+        "Social Media Management (All platforms)",
+        "Custom Content Strategy",
+        "Influencer Marketing",
+        "24/7 Support",
+        "Monthly Reports",
+      ],
+    },
+  },
+  about: {
+    title: "About Tam Soft",
+    subtitle:
+      "We are a digital marketing agency passionate about helping brands grow",
+    mission: "Our Mission",
+    missionText:
+      "To empower businesses with innovative digital marketing strategies that drive real results.",
+    vision: "Our Vision",
+    visionText:
+      "To be the leading digital marketing agency known for creativity and excellence.",
+    team: "Our Team",
+    teamText:
+      "We are a team of creative professionals dedicated to your success.",
+  },
+  // locales/en.js (أضف هذه الكائنات داخل ملف en.js)
+auth: {
+  welcomeBack: "Welcome Back",
+  signInToAccount: "Sign in to your account",
+  email: "Email",
+  emailPlaceholder: "Enter your email",
+  password: "Password",
+  passwordPlaceholder: "Enter your password",
+  rememberMe: "Remember me",
+  forgotPassword: "Forgot password?",
+  signIn: "Sign In",
+  orContinueWith: "Or continue with",
+  continueWithGoogle: "Continue with Google",
+  continueWithGithub: "Continue with GitHub",
+  noAccount: "Don't have an account?",
+  signUp: "Sign up",
+  byContinuing: "By continuing, you agree to our",
+  terms: "Terms of Service",
+  and: "and",
+  privacy: "Privacy Policy",
+  },
+// locales/en.js (أضف هذه الكائنات)
+forgotPassword: {
+  backToLogin: "Back to login",
+  title: "Forgot Password?",
+  subtitle: "Enter your email address and we'll send you a link to reset your password",
+  email: "Email Address",
+  emailPlaceholder: "Enter your email address",
+  sendResetLink: "Send Reset Link",
+  invalidEmail: "Please enter a valid email address",
+  checkEmail: "Check Your Email",
+  resetLinkSent: "We've sent a password reset link to:",
+  checkSpam: "If you don't see it in your inbox, please check your spam folder",
+  needHelp: "Need help?",
+  contactSupport: "Contact Support",
+  },
+// locales/en.js (أضف هذه الكائنات)
+resetPassword: {
+  backToLogin: "Back to login",
+  title: "Reset Password",
+  subtitle: "Enter your new password below",
+  newPassword: "New Password",
+  newPasswordPlaceholder: "Enter your new password",
+  confirmPassword: "Confirm Password",
+  confirmPasswordPlaceholder: "Confirm your new password",
+  resetPassword: "Reset Password",
+  passwordStrength: "Password strength:",
+  weak: "Weak",
+  medium: "Medium",
+  strong: "Strong",
+  minLength: "At least 8 characters",
+  hasLowercase: "Contains lowercase letter",
+  hasUppercase: "Contains uppercase letter",
+  hasNumber: "Contains number",
+  passwordMismatch: "Passwords do not match",
+  passwordTooShort: "Password must be at least 8 characters",
+  invalidToken: "Invalid or expired reset link",
+  verifying: "Verifying your reset link...",
+  success: "Password Reset Successful!",
+  successMessage: "Your password has been reset successfully.",
+  redirecting: "You will be redirected to login page in 3 seconds...",
+  goToLogin: "Go to Login",
+  requestNewLink: "Request new reset link",
+  error: "An error occurred. Please try again.",
+},
+  footer: {
+    rights: "All rights reserved",
+    privacy: "Privacy Policy",
+    terms: "Terms of Service",
+  },
+};
